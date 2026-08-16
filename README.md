@@ -159,6 +159,7 @@ Curated list of my favorite tech products, insightful IT learning resources, and
 - [Synthesia](https://www.synthesia.io/): Say goodbye to cameras, microphones and actors. Create professional video content in minutes.
 
 - [Pictory](https://pictory.ai/): Automatically create short, highly-sharable branded videos from your long form content. Quick, easy & cost-effective. No technical skills or software download required.
+- [videos.social](https://videos.social/?utm_source=moha-01-awesome-tech-resources&utm_medium=directory&utm_campaign=listing-wave-d): Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. Packs from $10. 1 credit = 1 render.
 
 ### Whatever
 
